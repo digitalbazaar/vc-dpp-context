@@ -1,6 +1,6 @@
 {
   "name": "@digitalbazaar/vc-dpp-context",
-  "version": "0.0.1-0",
+  "version": "1.0.0",
   "description": "VC Disabled Parking Placard JSON-LD Contexts",
   "type": "module",
   "main": "./lib/index.js",
